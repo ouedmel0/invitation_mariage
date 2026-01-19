@@ -62,7 +62,7 @@ const weddingData = {
     <AudioBar
       src="/music.mp3"
       title="Lynda - je te donnerai"
-      :autoStart="false"
+      :autoStart="true"
     />
   </div>
 </template>
